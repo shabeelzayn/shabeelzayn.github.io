@@ -4,6 +4,8 @@
    ===================================================================== */
 
 const CAPCUT_VIDEOS = [
+  { group: "adcrox", title: "Adcrox Reel V4", tag: "FEATURED", size: "NEW EDIT", progress: 88, thumb: "assets/thumbs/cap_new_1.jpg", url: "https://drive.google.com/file/d/16sAbqh-WqWPxH3wU8r4-5EGdHwqtg8FS/view?usp=sharing" },
+  { group: "adcrox", title: "Portfolio Reel V2", tag: "SHOWREEL", size: "NEW EDIT", progress: 92, thumb: "assets/thumbs/cap_new_2.jpg", url: "https://drive.google.com/file/d/1SvQF9ircphaUQ-U6Jp0Zwfe9MOT5sWGM/view?usp=drive_link" },
   { group: "adcrox", title: "Adcrox 1 Year", tag: "ANNIVERSARY", size: "489.5 MB", progress: 72, thumb: "assets/thumbs/cap_1.jpg", url: "https://drive.google.com/file/d/15TPnbSI4-U66dOVR4XiidI_LCyOgwbfj/view" },
   { group: "adcrox", title: "Anniversary Final", tag: "BRAND CUT", size: "97.2 MB", progress: 58, thumb: "assets/thumbs/cap_2.jpg", url: "https://drive.google.com/file/d/1dpKkpQCvDsVfHp5UclsdUFevrKlLRDWC/view" },
   { group: "adcrox", title: "Team Adcrox", tag: "CULTURE", size: "184.4 MB", progress: 84, thumb: "assets/thumbs/cap_3.jpg", url: "https://drive.google.com/file/d/1iM5Zi5V4FOtTxSb90ywcUfwDYbB7uGBT/view" },
